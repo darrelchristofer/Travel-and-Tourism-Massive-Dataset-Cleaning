@@ -1,6 +1,10 @@
 # Travel and Tourism Massive Dataset Cleaning
 
-A full Data Cleaning Project from a three table data about travel and tourism
+An end-to-end data cleaning portfolio project turning three messy tables from a fictional travel and tourism dataset (customers, properties, and bookings) into clean, analysis-ready data.
+
+**Tools Used:** Python (pandas, NumPy), Jupyter Notebook (VS Code)
+
+**Methods / Metrics:** Data Profiling, Data Cleaning, Data Standardization, Deduplication (Entity Resolution), Missing Value Imputation, Outlier Handling, Data Validation
 
 ---
 ## 📌 Main Objective
